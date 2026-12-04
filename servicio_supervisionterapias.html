@@ -34,6 +34,12 @@ footer a, footer a i { color: #fff !important; }
     .whatsapp-float{ position:fixed !important; bottom:20px; right:20px; width:60px; height:60px; background:#25d366; color:#fff; border-radius:50%; text-align:center; font-size:32px; line-height:60px; z-index:9999; box-shadow:0 2px 6px rgba(0,0,0,.3); transition:all .3s; }
     .whatsapp-float:hover{ background:#1ebe57; transform:scale(1.05); }
     @media (max-width:900px){ .main-header{ padding:2rem 1rem; } .service-hero{ padding:1.2rem; } }
+    /* Bloque "En qué te puedo acompañar" con foto al lado */
+    .acompanar{ display:flex; gap:2rem; align-items:center; margin:1.5rem 0; }
+    .acompanar-texto{ flex:1 1 55%; }
+    .acompanar-texto h2{ margin-top:0; }
+    .acompanar-foto{ flex:1 1 40%; max-width:40%; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+    @media (max-width:700px){ .acompanar{ flex-direction:column; align-items:stretch; } .acompanar-foto{ max-width:100%; } }
   </style>
   <!-- Cookies y Google Analytics (solo con consentimiento) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css">
@@ -73,6 +79,8 @@ footer a, footer a i { color: #fff !important; }
   <li><b>Recursos</b> y propuestas prácticas para proponer a los pacientes.</li>
 </ul>
 
+<div class="acompanar">
+  <div class="acompanar-texto">
 <h2>¿En qué te puedo acompañar?</h2>
 <ul>
   <li>Revisar casos y procesos terapéuticos desde una mirada externa.</li>
@@ -81,6 +89,9 @@ footer a, footer a i { color: #fff !important; }
   <li>Sostenerte emocionalmente en tu rol como terapeuta.</li>
   <li>Fortalecer tu confianza y presencia en el acompañamiento.</li>
 </ul>
+  </div>
+  <img class="acompanar-foto" src="./images/supervision-psicologos-barcelona-optimizada.jpg" alt="Supervisión de terapias para psicólogos en Barcelona" loading="lazy" style="object-position:center 35%;">
+</div>
 
 <h2>¿Cuánto duran las sesiones y qué coste tienen?</h2>
 <p>
